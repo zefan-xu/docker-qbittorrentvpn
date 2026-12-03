@@ -23,7 +23,7 @@ ARG OPENVPN_VERSION=2.7.0-1ubuntu1.4
 ARG WIREGUARD_TOOLS_VERSION=1.0.20250521-1ubuntu1
 # libssl3t64 and openssl-provider-legacy ship the same version as the openssl CLI.
 # renovate: datasource=deb depName=openssl suite=resolute-updates components=main binaryArch=amd64
-ARG OPENSSL_VERSION=3.5.5-1ubuntu3.7
+ARG OPENSSL_VERSION=3.5.5-1ubuntu3.8
 
 ENV DEBIAN_FRONTEND=noninteractive \
     S6_VERBOSITY=1 \
