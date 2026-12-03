@@ -30,7 +30,7 @@ jobs:
           fi
           test -c /dev/net/tun
           # renovate: datasource=docker depName=ubuntu versioning=docker
-          docker run --rm --cap-add NET_ADMIN --device /dev/net/tun ubuntu:26.04@sha256:2431ef40ba297198424288808116592542a461063c4abe97e2bbe048582b8d49 bash -c \
+          docker run --rm --cap-add NET_ADMIN --device /dev/net/tun ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd bash -c \
             'apt-get update && apt-get install -y --no-install-recommends iproute2 >/dev/null && ip tuntap add dev testtun mode tun && ip link show testtun'
 
   lint:
